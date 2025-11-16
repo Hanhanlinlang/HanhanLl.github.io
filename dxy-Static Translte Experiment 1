@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dxy-202330809195翻译静态界面</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft Yahei", sans-serif;
+            color: #333;
+        }
+        header {
+            background-color: #c01e27; 
+            color: white;
+            padding: 0.5rem 0;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding: 0.5rem 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .banner {
+            background-color: #c01e27;
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+            background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('https://picsum.photos/1200/400'); /* 占位图 */
+            background-size: cover;
+            background-position: center;
+        }
+        .banner h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .banner p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .btn {
+            background-color: white;
+            color: #c01e27;
+            padding: 0.8rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+        }
+        .languages {
+            margin-bottom: 3rem;
+        }
+        .languages h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #c01e27;
+        }
+        .lang-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+        }
+        .lang-item {
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .insights h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #c01e27;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">首页</a></li>
+                <li><a href="#">单词翻译</a></li>
+                <li><a href="#">文档翻译</a></li>
+                <li><a href="#">语音翻译</a></li>
+                <li><a href="#">关于我们</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="banner">
+        <h2>精准翻译 连接世界</h2>
+        <p>专业的多语种翻译工具，满足您的各种翻译需求</p>
+        <a href="#" class="btn">立即开始</a>
+    </section>
+    <div class="container">
+        <section class="features">
+            <div class="card">
+                <img src="https://picsum.photos/200/200?random=1" alt="单词翻译">
+                <h3>单词翻译</h3>
+                <p>支持中译英、英译中，提供详细的单词释义、例句和发音。</p>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/200/200?random=2" alt="文档翻译">
+                <h3>文档翻译</h3>
+                <p>可导入PDF、Word等格式文档，快速完成大段文本翻译。</p>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/200/200?random=3" alt="语音翻译">
+                <h3>语音翻译</h3>
+                <p>支持语音输入和输出，实时翻译对话，助力跨语言交流。</p>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/200/200?random=4" alt="翻译历史">
+                <h3>翻译历史</h3>
+                <p>自动保存您的翻译记录，方便随时查看和管理。</p>
+            </div>
+        </section>
+        <section class="languages">
+            <h2>热门翻译语种</h2>
+            <div class="lang-grid">
+                <div class="lang-item">中译英</div>
+                <div class="lang-item">英译中</div>
+                <div class="lang-item">中译日</div>
+                <div class="lang-item">日译中</div>
+                <div class="lang-item">中译韩</div>
+                <div class="lang-item">韩译中</div>
+                <div class="lang-item">中译法</div>
+                <div class="lang-item">法译中</div>
+            </div>
+        </section>
+        <section class="testimonials">
+            <h2>用户评价</h2>
+            <div class="features">
+                <div class="card">
+                    <p>“翻译非常准确，尤其是专业术语，帮了我很大的忙！”</p>
+                    <p class="author">—— 李同学</p>
+                </div>
+                <div class="card">
+                    <p>“语音翻译太方便了，和外国朋友交流再也不用担心语言障碍。”</p>
+                    <p class="author">—— 王女士</p>
+                </div>
+                <div class="card">
+                    <p>“文档翻译功能很强大，处理长篇论文翻译效率很高。”</p>
+                    <p class="author">—— 张老师</p>
+                </div>
+            </div>
+        </section>
+        <section class="insights">
+            <h2>人生感悟</h2>
+            <div class="features">
+                <div class="card">
+                    <img src="https://picsum.photos/200/200?random=5" alt="感悟1">
+                    <h3>行而不辍，未来可期</h3>
+                    <p>Keep moving forward, and the future is promising.</p>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/200/200?random=6" alt="感悟2">
+                    <h3>不忘初心，方得始终</h3>
+                    <p>Never forget why you started, and you can accomplish your mission.</p>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/200/200?random=7" alt="感悟3">
+                    <h3>心有山海，静而无边</h3>
+                    <p>With mountains and seas in your heart, you can be calm and boundless.</p>
+                </div>
+                <div class="card">
+                    <img src="https://picsum.photos/200/200?random=8" alt="感悟4">
+                    <h3>不负韶华，砥砺前行</h3>
+                    <p>Live up to your youth and strive forward.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <p>© 202330809195-dxy翻译静态页面实验-</p>
+    </footer>
+</body>
+</html>
